@@ -34,7 +34,6 @@
     created-at: uint
   }
 )
-
 ;; Eligible claimants - Pre-approved addresses with claim amounts
 (define-map eligible-claimants
   {period-id: uint, claimant: principal}
