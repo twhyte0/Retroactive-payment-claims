@@ -138,7 +138,6 @@
 )
 
 ;; Claim Period Management
-
 (define-public (create-claim-period
   (name (string-ascii 100))
   (description (string-ascii 500))
