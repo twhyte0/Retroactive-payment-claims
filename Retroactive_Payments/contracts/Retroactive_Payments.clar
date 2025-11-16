@@ -186,7 +186,6 @@
 )
 
 ;; Claimant Management
-
 (define-public (add-eligible-claimant
   (period-id uint)
   (claimant principal)
