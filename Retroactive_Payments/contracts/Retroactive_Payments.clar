@@ -278,7 +278,6 @@
 )
 
 ;; Claim functions
-
 (define-public (claim-payment (period-id uint) (amount uint))
   (let
     (
