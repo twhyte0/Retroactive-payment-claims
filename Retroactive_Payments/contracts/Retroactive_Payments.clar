@@ -45,7 +45,6 @@
     is-verified: bool
   }
 )
-
 ;; Claim history - Track all claim transactions
 (define-map claim-history
   {period-id: uint, claimant: principal, claim-number: uint}
