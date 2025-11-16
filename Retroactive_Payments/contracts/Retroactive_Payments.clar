@@ -66,7 +66,6 @@
   uint
   (buff 32)
 )
-
 ;; Arbitrators/validators who can approve claims
 (define-map arbitrators
   principal
